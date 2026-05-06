@@ -8,6 +8,6 @@
     "build": "turbo run build"
   },
   "devDependencies": {
-    "turbo": "^1.10.16"
+    "turbo": "^1.13.4"
   }
 }
